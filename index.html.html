@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prashant Darshanwar — AI Engineer</title>
+<meta name="claude:search" content="Personal portfolio website of Prashant Darshanwar, an AI engineer in Nagpur. Visitors browse his experience, machine learning and RAG projects, skills and contact links. Dark, minimal single-page developer portfolio, similar to an AI engineer portfolio site.">
+<style>
+:root{--bg:#07080a;--card:#101216;--line:#1e2128;--text:#e8eaed;--mute:#8b919b;--acc:#5eead4;--acc2:#818cf8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f7f8fa;--card:#fff;--line:#e3e6ea;--text:#14171c;--mute:#5d6470;--acc:#0f766e;--acc2:#4f46e5}}
+:root[data-theme="dark"]{--bg:#07080a;--card:#101216;--line:#1e2128;--text:#e8eaed;--mute:#8b919b;--acc:#5eead4;--acc2:#818cf8}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600}
+.mono{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#07080a;font-weight:700;font-size:13px}
+.links{display:flex;gap:20px;font-size:14px;color:var(--mute);overflow-x:auto}
+.links a:hover{color:var(--text)}
+.hero{padding:84px 0 56px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.pill{display:inline-block;font-size:13px;color:var(--acc);border:1px solid var(--line);padding:4px 12px;border-radius:99px;margin-bottom:20px}
+h1{font-size:clamp(36px,6vw,58px);line-height:1.08;margin:0 0 16px;letter-spacing:-.02em}
+.lead{font-size:19px;color:var(--text);margin:0 0 12px}
+.sub{color:var(--mute);margin:0 0 28px}
+.btn{display:inline-block;padding:11px 20px;border-radius:10px;font-weight:600;font-size:15px;margin:0 10px 10px 0;border:1px solid var(--line)}
+.btn.p{background:var(--acc);color:#07080a;border-color:var(--acc)}
+.btn:hover{transform:translateY(-1px)}
+.avatar{aspect-ratio:1;max-width:320px;width:100%;margin:0 auto;border-radius:28px;background:radial-gradient(circle at 30% 20%,color-mix(in srgb,var(--acc) 35%,transparent),transparent 60%),radial-gradient(circle at 80% 90%,color-mix(in srgb,var(--acc2) 40%,transparent),transparent 55%),var(--card);border:1px solid var(--line);display:grid;place-items:center;font-size:84px;font-weight:700;letter-spacing:-.04em}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:8px 0 20px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stat b{display:block;font-size:28px;color:var(--acc);letter-spacing:-.02em}
+.stat span{font-size:13px;color:var(--mute)}
+section{padding:64px 0 8px}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+h2{font-size:clamp(28px,4vw,38px);margin:6px 0 8px;letter-spacing:-.02em}
+.intro{color:var(--mute);margin:0 0 28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;margin-bottom:18px}
+.row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--mute);font-size:14px}
+.card h3{margin:6px 0 2px;font-size:21px}
+.co{color:var(--acc);font-size:15px;margin-bottom:12px}
+ul{margin:0;padding-left:20px}
+li{margin-bottom:9px;color:var(--text)}
+li b{font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.grid .card{margin:0;display:flex;flex-direction:column}
+.grid .card h3{font-size:19px}
+.grid p{color:var(--mute);margin:8px 0 14px;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+.tag{font-size:12.5px;padding:3px 10px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}
+.lnk{display:inline-block;margin-top:16px;font-size:14px;font-weight:600;color:var(--acc)}.lnk:hover{text-decoration:underline}
+.kicker{font-size:12.5px;color:var(--acc2);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.impact{color:var(--acc);font-weight:600;font-size:14px;margin:0 0 12px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.skills .card{margin:0}
+.skills h3{font-size:16px;margin:0 0 12px}
+.edu{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.contact{text-align:center;padding:72px 0 40px}
+.contact .card{padding:44px 22px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:14px;text-align:center}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:48px}.avatar{max-width:200px;font-size:56px;order:-1;margin:0 0 4px}.stats{grid-template-columns:repeat(2,1fr)}.logo span:last-child{display:none}}
+</style>
+</head>
+<body id="top">
+<nav><div class="wrap">
+<a class="logo" href="#top"><span class="mono">PD</span><span>Prashant Darshanwar</span></a>
+<div class="links"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<main class="wrap">
+<header class="hero">
+<div>
+<span class="pill">AI Engineer · Nagpur, Maharashtra</span>
+<h1>Prashant Darshanwar</h1>
+<p class="lead">AI engineer building RAG and machine learning systems that run in production.</p>
+<p class="sub">I build hybrid retrieval pipelines, LLM applications and ML models, and take them from requirement to deployment with FastAPI, Docker, MLflow and CI/CD.</p>
+<a class="btn p" href="mailto:prashantdarshanwar70715@gmail.com">Get in touch</a>
+<a class="btn" href="https://github.com/prashantdarshanwar" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://linkedin.com/in/prashant-darshanwar-0310b222a" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+<div class="avatar" aria-hidden="true">PD</div>
+</header>
+
+<div class="stats">
+<div class="stat"><b>2</b><span>RAG systems built</span></div>
+<div class="stat"><b>~25%</b><span>better retrieval relevance</span></div>
+<div class="stat"><b>~40%</b><span>lower response latency</span></div>
+<div class="stat"><b>&lt;15 min</b><span>automated deployment</span></div>
+</div>
+
+<section id="experience">
+<div class="eyebrow">Experience</div>
+<h2>Where I’ve worked</h2>
+<p class="intro">Production machine learning, data pipelines and analytics, the foundation for my AI engineering work.</p>
+<div class="card">
+<div class="row"><span>Nov 2025 – Jun 2026</span><span>Nagpur</span></div>
+<h3>Data Science Intern</h3>
+<div class="co">Hisan Labs Private Limited</div>
+<ul>
+<li><b>Built an end-to-end customer churn model</b> on 200K+ records with Logistic Regression, Random Forest and XGBoost, using hyperparameter tuning and k-fold cross-validation to reach 88% accuracy and 0.91 ROC-AUC, then deployed it to the company’s internal dashboard.</li>
+<li><b>Ran EDA and statistical validation</b>: missing-value treatment, outlier detection, feature engineering and selection, plus hypothesis testing to validate customer behaviour patterns before presenting to stakeholders.</li>
+<li><b>Automated ETL pipelines</b> in Python, SQL and Pandas, feeding MySQL reporting layers used daily by the analytics team.</li>
+<li><b>Built Power BI dashboards</b> for weekly KPIs, revenue trends and regional performance, cutting manual reporting time by about 40%.</li>
+</ul>
+</div>
+</section>
+
+<section id="projects">
+<div class="eyebrow">Projects</div>
+<h2>Things I’ve built</h2>
+<p class="intro">RAG, retrieval and MLOps systems, built end to end and served through FastAPI.</p>
+<div class="grid">
+<div class="card">
+<span class="kicker">Hybrid RAG</span>
+<h3>Sanskrit RAG System</h3>
+<p class="impact">~25% better retrieval relevance · ~40% lower latency</p>
+<p style="margin-top:0">A CPU-optimised hybrid RAG framework for Sanskrit document QA, combining dense embedding search with sparse keyword retrieval to handle complex morphology. Uses lightweight HuggingFace models with FAISS, served via FastAPI, so it runs on low-resource machines without GPUs.</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">LangChain</span><span class="tag">FAISS</span><span class="tag">HuggingFace</span><span class="tag">FastAPI</span><span class="tag">NLP</span></div>
+<a class="lnk" href="https://github.com/prashantdarshanwar/RAG_SANSKRIT_PRASHANTDARSHANWAR" target="_blank" rel="noopener">View on GitHub ↗</a>
+</div>
+<div class="card">
+<span class="kicker">RAG · Telecom</span>
+<h3>3GPP RAG Assistant</h3>
+<p class="impact">Grounded answers with hallucination guardrails</p>
+<p style="margin-top:0">An assistant for questions over 3GPP technical specifications. Section-aware chunking, dense + sparse retrieval (BM25/FAISS), reranking and evidence-grounded generation, with retrieval validation that separates supported answers from unsupported queries. Exposed through FastAPI for local, CPU-oriented deployment.</p>
+<div class="tags"><span class="tag">BM25</span><span class="tag">FAISS</span><span class="tag">Reranking</span><span class="tag">Guardrails</span><span class="tag">FastAPI</span></div>
+<a class="lnk" href="https://github.com/prashantdarshanwar/3GPP-RAG-Assistant-" target="_blank" rel="noopener">View on GitHub ↗</a>
+</div>
+<div class="card">
+<span class="kicker">MLOps</span>
+<h3>Online Shopper Purchase Intention</h3>
+<p class="impact">91% ROC-AUC · +8% accuracy over baseline</p>
+<p style="margin-top:0">An end-to-end pipeline predicting purchase intent from browsing data. Compared Random Forest and XGBoost with tuning and cross-validation, tracked experiments in MLflow, and deployed a containerised FastAPI model on Render with GitHub Actions CI/CD, cutting deployment from hours to under 15 minutes.</p>
+<div class="tags"><span class="tag">Docker</span><span class="tag">MLflow</span><span class="tag">GitHub Actions</span><span class="tag">Render</span><span class="tag">XGBoost</span><span class="tag">Scikit-learn</span></div>
+<a class="lnk" href="https://github.com/prashantdarshanwar/Online-Shoppers-Intention-API" target="_blank" rel="noopener">View on GitHub ↗</a>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<div class="eyebrow">Toolkit</div>
+<h2>What I work with</h2>
+<p class="intro">Tools and techniques across the data science lifecycle.</p>
+<div class="skills">
+<div class="card"><h3>Generative AI &amp; RAG</h3><div class="tags"><span class="tag">LLMs</span><span class="tag">RAG</span><span class="tag">Hybrid retrieval</span><span class="tag">BM25</span><span class="tag">FAISS</span><span class="tag">Reranking</span><span class="tag">LangChain</span><span class="tag">HuggingFace</span><span class="tag">Prompt engineering</span><span class="tag">Hallucination guardrails</span></div></div>
+<div class="card"><h3>Machine learning</h3><div class="tags"><span class="tag">Logistic Regression</span><span class="tag">Random Forest</span><span class="tag">XGBoost</span><span class="tag">Regression</span><span class="tag">Classification</span><span class="tag">Clustering</span><span class="tag">Hyperparameter tuning</span></div></div>
+<div class="card"><h3>Statistics</h3><div class="tags"><span class="tag">Hypothesis testing</span><span class="tag">A/B testing</span><span class="tag">Confidence intervals</span><span class="tag">Sampling</span><span class="tag">Bias-variance</span><span class="tag">Probability</span></div></div>
+<div class="card"><h3>Data science</h3><div class="tags"><span class="tag">EDA</span><span class="tag">Feature engineering</span><span class="tag">Feature selection</span><span class="tag">Data cleaning</span><span class="tag">Outlier treatment</span></div></div>
+<div class="card"><h3>Languages &amp; libraries</h3><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Scikit-learn</span><span class="tag">TensorFlow</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span></div></div>
+<div class="card"><h3>Data &amp; BI</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">ETL</span></div></div>
+<div class="card"><h3>Cloud &amp; MLOps</h3><div class="tags"><span class="tag">Docker</span><span class="tag">MLflow</span><span class="tag">GitHub Actions</span><span class="tag">CI/CD</span><span class="tag">AWS S3</span><span class="tag">Render</span></div></div>
+<div class="card"><h3>Developer tools</h3><div class="tags"><span class="tag">FastAPI</span><span class="tag">REST APIs</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Jupyter</span><span class="tag">VS Code</span><span class="tag">Colab</span></div></div>
+</div>
+</section>
+
+<section id="education">
+<div class="eyebrow">Credentials</div>
+<h2>Education &amp; certification</h2>
+<p class="intro">&nbsp;</p>
+<div class="card edu"><div><h3>B.Tech, Artificial Intelligence and Data Science</h3><div class="co">Wainganga College of Engineering, Nagpur</div></div><span class="row">2026</span></div>
+<div class="card edu"><div><h3>Data Science Professional Certificate</h3><div class="co">Cloudblitz</div></div><span class="row">2026</span></div>
+<div class="card edu"><div><h3>HSC — Science (PCM)</h3><div class="co">Maharashtra State Board</div></div><span class="row">2022</span></div>
+</section>
+
+<section id="contact" class="contact">
+<div class="card">
+<div class="eyebrow">Contact</div>
+<h2>Looking for an AI engineer? Let’s talk.</h2>
+<p class="intro">Based in Nagpur, Maharashtra.</p>
+<a class="btn p" href="mailto:prashantdarshanwar70715@gmail.com">prashantdarshanwar70715@gmail.com</a>
+<a class="btn" href="https://linkedin.com/in/prashant-darshanwar-0310b222a" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/prashantdarshanwar" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="tel:+917083553011">+91 70835 53011</a>
+</div>
+</section>
+</main>
+<footer>© 2026 Prashant Darshanwar · Nagpur, India</footer>
+</body>
+</html>
